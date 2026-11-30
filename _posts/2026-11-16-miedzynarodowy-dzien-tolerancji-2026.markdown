@@ -10,7 +10,7 @@ tags:
   - wykluczenie-spoleczne
   - szacunek
 description: "Międzynarodowy Dzień Tolerancji przypomina, że szacunek dla różnorodności jest podstawą społeczeństwa, w którym nikt nie powinien być wykluczany z powodu swojej odmienności."
-image: "/uploads/miedzynarodowy-dzien-tolerancji.jpg"
+image: "/uploads/miedzynarodowy-dzien-tolerancji-2026.jpg"
 ---
 
 16 listopada obchodzimy Międzynarodowy Dzień Tolerancji. Tolerancja nie oznacza obojętności ani rezygnacji z własnych przekonań. Oznacza szacunek dla godności drugiego człowieka i prawo do różnorodności.
